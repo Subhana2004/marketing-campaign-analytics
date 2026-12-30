@@ -1,0 +1,23 @@
+{
+  "impressions": 2850000,
+  "clicks": 1000359,
+  "campaigns": 670,
+  "transformed_cost": 787.5593355253412,
+  "attributed_conversions": 50698,
+  "observed_unique_conversions": 93684,
+  "attribution_flagged_impressions": 75061,
+  "duplicate_attribution_rows_removed": 24363,
+  "ctr": 0.35100315789473685,
+  "attributed_conversion_rate": 0.017788771929824563,
+  "transformed_cost_per_click": 0.0007872767031888964,
+  "transformed_cost_per_attributed_conversion": 0.015534327498626006,
+  "timestamp_first": 0,
+  "timestamp_last": 462194,
+  "days_included": 6,
+  "eligible_campaigns": 65,
+  "investigate_campaigns": 36,
+  "efficient_candidates": 13,
+  "null_source_fields": 0,
+  "first_shard_rows": 2850000,
+  "reconciliation": "PASS"
+}
