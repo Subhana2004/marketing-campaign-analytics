@@ -1,5 +1,7 @@
 # Marketing Campaign Performance & Budget Efficiency
 
+[Open the live interactive dashboard](https://marketing-campaign-analytics.vercel.app/)
+
 **Business analytics portfolio project — SQLite, Python, Excel, Power BI-ready data.**  
 Which campaigns draw the largest share of ad cost, and which require investigation before the budget is moved?
 
